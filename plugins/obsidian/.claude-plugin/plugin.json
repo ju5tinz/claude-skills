@@ -1,0 +1,8 @@
+{
+  "name": "obsidian",
+  "version": "0.1.0",
+  "description": "Save Claude Code conversations to an Obsidian vault as session and topic notes, and recall them later.",
+  "author": {
+    "name": "Justin Zhang"
+  }
+}
